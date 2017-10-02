@@ -13,5 +13,6 @@ O professor que possuir um projeto poderá se cadastrar no sistema informando ap
 O professor que se cadastrou no sistema deverá informar seu usuário e senha criados no cadastrado.
 O aluno deverá informar seu usuário e senha criados no momento do cadastro.
 
-# UC05: 
+# UC05: Realizar frequência
+O aluno deverá entrar no sistema e marcar os dias em que realizou as atividades da bolsa.
 
