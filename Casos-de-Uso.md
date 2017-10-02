@@ -6,4 +6,12 @@ Um professor, já cadastrado no sistema, realiza o cadastro da bolsa em seu perf
 # UC02: Inscrição em uma bolsa
 Os alunos ,com acesso ao sistema, podem visualizar as bolsas cadastradas, antes de realizar o cadastro, e ter a opção de selecionar a bolsa em que seja possível a inscrição.
 
+# UC03: Inscrição de professor no sistema
+O professor que possuir um projeto poderá se cadastrar no sistema informando apenas seus dados pessoais e a área de atuação.
+
+# UC04: Login no sistema
+O professor que se cadastrou no sistema deverá informar seu usuário e senha criados no cadastrado.
+O aluno deverá informar seu usuário e senha criados no momento do cadastro.
+
+# UC05: 
 
