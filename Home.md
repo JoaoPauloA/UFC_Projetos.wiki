@@ -1,3 +1,3 @@
-<font color="#000000"> UFC </font><br>
+UFC (Universidade Federal do Ceará 
 
  <a href="">Universidade Federal do Ceará</a>
