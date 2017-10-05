@@ -1,3 +1,3 @@
 UFC (Universidade Federal do Ceará 
 
- <a href="">Universidade Federal do Ceará</a>
+ <a href="http://www.ufc.br/">Universidade Federal do Ceará</a>
