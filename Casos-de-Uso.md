@@ -35,7 +35,7 @@
 * Caso o professor não esteja online o sistema exibe os horários que o professor informou onde estaria livre.
 
 # CASOS DE USO - FORMATO COMPLETO
-### Cadastrar projeto no sistema - CDU008
+### Cadastrar projeto no sistema - CDU009
 > Ator Principal:
 
 * Professor
@@ -69,7 +69,7 @@
 2. O sistema informa que o professor ultrapassou a capacidade de projetos cadastrados.
 3. O professor pode requerer um projeto que não é aceito pelo IF. 
 
-### Inscrever-se em projeto - CDU009
+### Inscrever-se em projeto - CDU010
 > Ator Principal: 
 
 * Aluno
@@ -102,7 +102,7 @@
 2. O sistema informa que o aluno ultrapassou a capacidade de projetos que ele pode se cadastradar.
 3. O aluno pode requerer um projeto ao qual não cumpre os requisitos. 
 
-### Registrar frequência  - CDU010
+### Registrar frequência  - CDU011
 
 > Ator Principal:
 
@@ -133,7 +133,7 @@
 1. A qualquer momento o aluno pode desistir do projeto.
 2. O sistema informa que o aluno ultrapassou a quantidade de faltas do projeto. 
 
-### Cadastrar informações - CDU011
+### Cadastrar informações - CDU012
 
 > Ator Principal:
 
