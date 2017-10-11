@@ -12,7 +12,7 @@ Visando uma melhor organização no processo de inscrição e seleção de bolsi
 
  *  Buscar atender as necessidades tanto de aluno ou professor para agregar valor, como qualquer publico que interagimos no sistema.
 
- *  Ser reconhecido no âmbito institucional e acadêmico como um  sistema que satisfaz seus usuários.
+ *  Ser reconhecido no âmbito institucional e acadêmico como um  sistema que satisfaz as necessidades de seus usuários.
 
  *  Ser global e referencia nos negócios que atua.
 
