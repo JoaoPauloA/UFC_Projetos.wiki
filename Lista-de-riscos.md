@@ -16,7 +16,7 @@
 
 * Partes envolvidas nao cientes do desafio do projeto.
 
-* Desconhecimento de alguma diretoria/abrangencia acerca da abrangencia do projeto.
+* Desconhecimento de alguma diretoria/unidade acerca da abrangencia do projeto.
 
 * Perda/roubo/sabotagem do codigo-fonte.
 
