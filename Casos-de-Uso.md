@@ -29,3 +29,7 @@
 ### Editar projeto - CDU003
 > DESCRIÇÃO
 * O usuário entra no sistema com um acesso de professor, visualiza seus projetos aprovados pela IF(Instituição Financiadora), vê quem está associado ao projeto, sua descrição e faz as edições necessárias.
+
+### Associar aluno ao projeto - CDU004
+> DESCRIÇÃO
+* Após receber o resultado da seleção de alunos para o projeto, o usuário responsável pelo projeto, deve associar os alunos que obtiveram os melhores resultados ao projeto, não podendo ultrapassar a quantidade de bolsas ofertadas pela IF(Instituição Financiado).
