@@ -20,4 +20,4 @@
 # CASOS DE USO - FORMATO RESUMIDO
 ### Analisar solicitação de cadastro de projeto - CDU001
 > DESCRIÇÃO
-        O professor entra no sistema e acessa os projetos solicitados, vê o status de solicitação e a etapa em que se encontra a solicitação do projeto.
+        * O professor entra no sistema e acessa os projetos solicitados, vê o status de solicitação e a etapa em que se encontra a solicitação do projeto.
