@@ -12,5 +12,7 @@
 * Se o professor ou aluno tentarem acessar e ocorrer erro de login mais tres vezes o sistema ira ser direcionado para outra pagina.
 
 ### Abrir chamado
-< CENARIO PRINCIPAL DE SUCESSO
+> CENARIO PRINCIPAL DE SUCESSO
 * O aluno que precisar se comunicar com com professor podera fazer a solicao online pelo sistema e o professor respondera.
+> CENARIO ALTERNATIVO
+* Caso o professor nao esteja online o sistema exibe os horarios que o professor informou onde estaria livre.
