@@ -16,3 +16,8 @@
 * O aluno que precisar se comunicar com com professor poderá fazer a solicitação online pelo sistema e o professor respondera.
 > CENÁRIO ALTERNATIVO
 * Caso o professor não esteja online o sistema exibe os horários que o professor informou onde estaria livre.
+
+# CASOS DE USO - FORMATO RESUMIDO
+### Analisar solicitação de cadastro de projeto - CDU001
+> DESCRIÇÃO
+* O professor entra no sistema e acessa os projetos solicitados, vendo o status de solicitação e a etapa em que se encontra.
