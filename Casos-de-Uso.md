@@ -1,41 +1,41 @@
 # CASOS DE USO - FORMATO RESUMIDO
-### Analisar solicitação de cadastro de projeto - CDU009
+### Analisar solicitação de cadastro de projeto - CDU001
 > DESCRIÇÃO
 * O professor entra no sistema e acessa os projetos solicitados, vê o status de solicitação e a etapa em que se encontra a solicitação do projeto.
 
-###  Visualizar projetos cadastrados - CDU010
+###  Visualizar projetos cadastrados - CDU002
 > DESCRIÇÃO
 * O usuário entra no sistema e visualiza um, caso seja aluno, ou mais projetos, caso seja professor, cadastrados, podendo ver quem está associado ao projeto e a sua descrição.
 
-###  Editar projeto - CDU011
+###  Editar projeto - CDU003
 > DESCRIÇÃO
 * O professor entra no sistema e visualiza um ou mais projetos cadastrados, vendo quem está associado ao projeto e sua descrição, fazendo assim, as edições necessárias.
 
-###  Associar aluno ao projeto - CDU012
+###  Associar aluno ao projeto - CDU004
 > DESCRIÇÃO
 * Após receber o resultado da seleção de alunos, para o projeto, o professor deve associar os alunos que obtiveram os melhores resultados ao projeto, não podendo ultrapassar a quantidade de bolsas ofertadas.
 
 # CASOS DE USO - FORMATO INFORMAL
-### Email Confirmação 
+### Email Confirmação - CDU005
 > CENÁRIO PRINCIPAL DE SUCESSO
 * O aluno que tiver regular com o projeto a IF(Instituição Financeira) se comunica com o sistema e o sistema envia para o aluno um email de confirmação
 > CENÁRIO ALTERNATIVO
 * Caso o aluno não esteja regular com o projeto recebera do sistema um relatório contendo suas inadimplências.
 
-### Acesso ao sistema
+### Acesso ao sistema - CDU006
 > CENÁRIO PRINCIPAL DE SUCESSO
 * O professor ou aluno que tiver cadastrado no sistema poderá inserir o usuário e senha no sistema e ter acesso ao sistema.
 > CENÁRIO ALTERNATIVO
 * Se o professor ou aluno tentarem acessar e ocorrer erro de login mais três vezes o sistema ira ser direcionado para outra pagina.
 
-### Abrir chamado
+### Abrir chamado - CDU007
 > CENÁRIO PRINCIPAL DE SUCESSO
 * O aluno que precisar se comunicar com com professor poderá fazer a solicitação online pelo sistema e o professor respondera.
 > CENÁRIO ALTERNATIVO
 * Caso o professor não esteja online o sistema exibe os horários que o professor informou onde estaria livre.
 
 # CASOS DE USO - FORMATO COMPLETO
-### Cadastrar projeto no sistema - CDU001
+### Cadastrar projeto no sistema - CDU008
 > Ator Principal:
 
 * Professor
@@ -69,7 +69,7 @@
 2. O sistema informa que o professor ultrapassou a capacidade de projetos cadastrados.
 3. O professor pode requerer um projeto que não é aceito pelo IF. 
 
-### Inscrever-se em projeto - CDU002
+### Inscrever-se em projeto - CDU009
 > Ator Principal: 
 
 * Aluno
@@ -102,7 +102,7 @@
 2. O sistema informa que o aluno ultrapassou a capacidade de projetos que ele pode se cadastradar.
 3. O aluno pode requerer um projeto ao qual não cumpre os requisitos. 
 
-### Registrar frequência  - CDU003
+### Registrar frequência  - CDU010
 
 > Ator Principal:
 
@@ -133,7 +133,7 @@
 1. A qualquer momento o aluno pode desistir do projeto.
 2. O sistema informa que o aluno ultrapassou a quantidade de faltas do projeto. 
 
-### Cadastrar informações - CDU004
+### Cadastrar informações - CDU011
 
 > Ator Principal:
 
