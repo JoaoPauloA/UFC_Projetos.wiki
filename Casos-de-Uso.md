@@ -21,3 +21,11 @@
 ### Analisar solicitação de cadastro de projeto - CDU001
 > DESCRIÇÃO
 * O professor entra no sistema e acessa os projetos solicitados, vê o status de solicitação e a etapa em que se encontra a solicitação do projeto.
+
+### Visualizar projetos cadastrados - CDU002
+> DESCRIÇÃO
+* O usuário entra no sistema e visualiza um, caso seja aluno, ou mais projetos, caso seja professor, cadastrados, podendo ver quem está associado ao projeto e as suas descrições.
+
+### Editar projeto - CDU003
+> DESCRIÇÃO
+* O usuário entra no sistema com um acesso de professor, visualiza seus projetos aprovados pela IF(Instituição Financiadora), vê quem está associado ao projeto, sua descrição e faz as edições necessárias.
