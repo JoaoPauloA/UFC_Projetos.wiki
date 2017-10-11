@@ -34,6 +34,12 @@
 > CENÁRIO ALTERNATIVO
 * Caso o professor não esteja online o sistema exibe os horários que o professor informou onde estaria livre.
 
+### Receber resultado do projeto - CDU008
+> CENÁRIO PRINCIPAL DE SUCESSO 
+* a instituição analisa o projeto com todos os seus dados, analisa se tem tem recursos disponíveis e libera o projeto com o numero de vagas.
+> CENÁRIO ALTERNATIVO
+* a instituição retorna uma mensagem informando a causa, motivo, razão ou circunstancia pela qual não pode liberar o projeto.
+
 # CASOS DE USO - FORMATO COMPLETO
 ### Cadastrar projeto no sistema - CDU009
 > Ator Principal:
