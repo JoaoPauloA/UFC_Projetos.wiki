@@ -1,2 +1,4 @@
 # CASOS DE USO - FORMATO INFORMAL
-+ OI
++ Email Confirmaçao 
+*
+-
