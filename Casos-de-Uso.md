@@ -56,3 +56,36 @@
 1. A qualquer momento o professor pode desistir de cadastrar o projeto.
 2. O sistema informa que o professor ultrapassou a capacidade de projetos cadastrados.
 3. O professor pode requerir um projeto que não é aceito pelo IF. 
+
+### Inscrever-se em projeto - CDU002
+> Ator Principal: 
+
+* Aluno
+
+> Interessados e interesses:
+
+* Aluno: Deseja inscrever-se um projeto no sistema.
+
+> Pré-condições:
+
+* O usuario com perfil de aluno deve esta logado no sistema e não deve ter atingido quantidade maxima de projetos.
+> Pós-condições:
+
+* O projeto é associada ao usuario e o numero de projeto que o usuario pode cadastrar-se diminui, o projeto é associado ao programa.
+
+> Cenario de Sucesso Principal:
+
+1. O usuario loga com perfil de aluno e inicia o cadastro no projeto.
+2. O sistema verifica se o usuario não atingiu limite de projetos  que ele pode se cadastrar.
+2.1 Se o aluno não tiver atingido o limite ele deve cadastrar-se no projeto.
+3. O sistema mostra os requisitos do projeto que o aluno quer se cadastrar.
+4. O aluno confirma o cadastro no projeto.
+5. O sistema envia para o programa os dados referentes ao aluno.
+6. O IF analisa o aluno e o associa a um programa.
+7. O IF confirma a solicitação.
+
+> Fluxos Alternativos:
+ 
+1. A qualquer momento o aluno pode desistir de se cadastrar no projeto.
+2. O sistema informa que o aluno ultrapassou a capacidade de projetos que ele pode se cadastradar.
+3. O aluno pode requerir um projeto ao qual não cumpre os requisitos. 
