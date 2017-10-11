@@ -4,7 +4,8 @@
 <p>Cada projeto pode ser organizado ou gerenciado por um ou mais professores e cada aluno pode concorrer no máximo a 3 bolsas, sendo, que quando selecionado, o aluno não pode ter mais de uma bolsa, então caso o mesmo seja aceito por 3 projetos, ele deve selecionar qual projeto ele irá ficar e receber a bolsa.</p>
 
 ### Finalidade
-<p>O sistema tem finalidade de gerenciar bolsas da UFC por meio de associação de projetos com programas ofertados por uma IF, facilitando o gerenciamento de projetos, a seleção de alunos bolsistas, o controle de frequência, a comunicação do bolsista com o professor orientador...</p>[Ler documento completo](https://github.com/JoaoPauloA/UFC_Projetos/wiki)
+<p>O sistema tem finalidade de gerenciar bolsas da UFC por meio de associação de projetos com programas ofertados por uma IF, facilitando o gerenciamento de projetos, a seleção de alunos bolsistas, o controle de frequência, a comunicação do bolsista com o professor orientador...</p>
+[Ler documento completo](https://github.com/JoaoPauloA/UFC_Projetos/wiki)
 
 
 	
