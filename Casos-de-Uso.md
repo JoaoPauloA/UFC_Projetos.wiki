@@ -1,18 +1,18 @@
 # CASOS DE USO - FORMATO INFORMAL
-### Email Confirmaçao 
-> CENARIO PRINCIPAL DE SUCESSO
-* O aluno que tiver regular com o projeto a IF(Institucao Financeira) se comunica com o sistema e o sistema envia para o aluno um email de confirmacao
-> CENARIO ALTERNATIVO
-* Caso o aluno nao esteja regular com o projeto recebera do sitema um relatorio contendo suas inadiplecias.
+### Email Confirmação 
+> CENÁRIO PRINCIPAL DE SUCESSO
+* O aluno que tiver regular com o projeto a IF(Instituição Financeira) se comunica com o sistema e o sistema envia para o aluno um email de confirmação
+> CENÁRIO ALTERNATIVO
+* Caso o aluno não esteja regular com o projeto recebera do sistema um relatório contendo suas inadimplências.
 
-### Acesso ao sitema
-> CENARIO PRINCIPAL DE SUCESSO
-* O professor ou aluno que tiver cadastrado no sistema podera inserir o usuario e senha no sistema e ter acesso ao sistema.
-> CENARIO ALTERNATIVO
-* Se o professor ou aluno tentarem acessar e ocorrer erro de login mais tres vezes o sistema ira ser direcionado para outra pagina.
+### Acesso ao sistema
+> CENÁRIO PRINCIPAL DE SUCESSO
+* O professor ou aluno que tiver cadastrado no sistema poderá inserir o usuário e senha no sistema e ter acesso ao sistema.
+> CENÁRIO ALTERNATIVO
+* Se o professor ou aluno tentarem acessar e ocorrer erro de login mais três vezes o sistema ira ser direcionado para outra pagina.
 
 ### Abrir chamado
-> CENARIO PRINCIPAL DE SUCESSO
-* O aluno que precisar se comunicar com com professor podera fazer a solicao online pelo sistema e o professor respondera.
-> CENARIO ALTERNATIVO
-* Caso o professor nao esteja online o sistema exibe os horarios que o professor informou onde estaria livre.
+> CENÁRIO PRINCIPAL DE SUCESSO
+* O aluno que precisar se comunicar com com professor poderá fazer a solicitação online pelo sistema e o professor respondera.
+> CENÁRIO ALTERNATIVO
+* Caso o professor não esteja online o sistema exibe os horários que o professor informou onde estaria livre.
