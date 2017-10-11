@@ -5,7 +5,7 @@
 
 ### Finalidade
 <p>O sistema tem finalidade de gerenciar bolsas da UFC por meio de associação de projetos com programas ofertados por uma IF, facilitando o gerenciamento de projetos, a seleção de alunos bolsistas, o controle de frequência, a comunicação do bolsista com o professor orientador...</p>
-[I'm an inline-style link](https://www.google.com)
+(e.g., [GitHub](https://github.com/))
 
 	
 
