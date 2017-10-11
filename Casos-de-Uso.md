@@ -10,3 +10,7 @@
 * O professor ou aluno que tiver cadastrado no sistema podera inserir o usuario e senha no sistema e ter acesso ao sistema.
 > CENARIO ALTERNATIVO
 * Se o professor ou aluno tentarem acessar e ocorrer erro de login mais tres vezes o sistema ira ser direcionado para outra pagina.
+
+### Abrir chamado
+< CENARIO PRINCIPAL DE SUCESSO
+* O aluno que precisar se comunicar com com professor podera fazer a solicao online pelo sistema e o professor respondera.
