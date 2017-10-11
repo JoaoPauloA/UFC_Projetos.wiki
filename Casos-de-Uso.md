@@ -28,19 +28,19 @@
 
 * Professor
 
-* Interessados e interesses:
+> Interessados e interesses:
  
- Professor: Deseja cadastrar um projeto no sistema.
+ * Professor: Deseja cadastrar um projeto no sistema.
 
-* Pré-condições:
+> Pré-condições:
 
- O usuario com perfil de professor deve esta logado no sistema e não deve ter atingido quantidade maxima de projetos.
+ * O usuario com perfil de professor deve esta logado no sistema e não deve ter atingido quantidade maxima de projetos.
 
-* Pós-condições:
+> Pós-condições:
 
- O projeto é associada ao usuario e o numero de projeto que o usuario pode cadastrar diminui, o projeto é associado ao programa.
+ * O projeto é associada ao usuario e o numero de projeto que o usuario pode cadastrar diminui, o projeto é associado ao programa.
 
-* Cenario de Sucesso Principal:
+> Cenario de Sucesso Principal:
 
 1. O usuario loga com perfil de professor e inicia o cadastro da projeto no programa.
 2. O sistema verifica se o usuario não atingiu limite de projetos  cadastrados.
@@ -51,7 +51,7 @@
 6. O IF analisa o projeto e o associa a um programa.
 7. O IF confirma a solicitação, informando a quantidade de vagas ofertadas para esse projeto.
 
-* Fluxos Alternativos: 
+> Fluxos Alternativos: 
 
 1. A qualquer momento o professor pode desistir de cadastrar o projeto.
 2. O sistema informa que o professor ultrapassou a capacidade de projetos cadastrados.
