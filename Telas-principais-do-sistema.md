@@ -1,1 +1,0 @@
-As principais telas do sistema estão devidamente listadas em um pdf.<a href = "https://drive.google.com/open?id=0B3WVKuE8hKGCVG4zejZ0NWtJY0k"> Cliqui</a> aqui para visualizar o pdf.<br>Tela inicial do sistema.
