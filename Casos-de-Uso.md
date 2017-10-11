@@ -24,9 +24,9 @@
 
 # CASOS DE USO - FORMATO COMPLETO
 ### Cadastrar projeto no sistema - CDU001
-* Ator Principal:
+> Ator Principal:
 
- Professor
+* Professor
 
 * Interessados e interesses:
  
