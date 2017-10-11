@@ -89,3 +89,64 @@
 1. A qualquer momento o aluno pode desistir de se cadastrar no projeto.
 2. O sistema informa que o aluno ultrapassou a capacidade de projetos que ele pode se cadastradar.
 3. O aluno pode requerir um projeto ao qual não cumpre os requisitos. 
+
+### Registrar frequencia  - CDU003
+
+> Ator Principal:
+
+* Professor
+
+> Interessados e interesses:
+
+* Professor: Deseja registrar frequência do aluno no sistema.
+
+> Pré-condições:
+
+* O usuario com perfil de professor deve esta logado no sistema, e o aluno inscrito em um projeto orientado por ele.
+> Pós-condições:
+
+* A frequencia é adicionada ao aluno e enviada para o IF .
+
+> Cenario de Sucesso Principal:
+
+1. O usuario loga com perfil de professor e inicia a frequencia do aluno.
+2. O sistema verifica se o aluno não atingiu a quantidade minima de faltas.
+2.1 Se o aluno não tiver atingido, ele é suspenso do projeto.
+3. O sistema mostra os requisitos e dados do aluno no projeto.
+4. O sistema envia para o IF a frequencia.
+5. O IF analisa a frequencia do aluno.
+
+> Fluxos Alternativos: 
+
+1. A qualquer momento o aluno pode desistir do projeto.
+2. O sistema informa que o aluno ultrapassou a quantidade de faltas do projeto. 
+
+### Cadastrar informações - CDU004
+
+> Ator Principal:
+
+* Professor
+
+> Interessados e interesses:
+
+* Professor: Deseja registrar novas informações no sistema.
+
+> Pré-condições:
+
+* O usuario com perfil de professor deve esta logado no sistema, e deve ter as permissões necessarias.
+
+> Pós-condições:
+
+* As informações são divulgadas na pagina principal do sistema.
+
+> Cenario de Sucesso Principal:
+
+1. O usuario loga com perfil de professor e inicia o cadastro de informações.
+2. O sistema verifica se as informações são validas e coesas.
+3. O sistema mostra as informações na home page.
+4. As informações são divulgadas para todos os perfis de usuario.
+
+> Fluxos Alternativos: 
+
+1. A informaçao cadastradapode conter conteudo improprio e ser removida.
+2. O sistema informa que o professor não tem permissão necessaria para cadastrar informaçoes. 
