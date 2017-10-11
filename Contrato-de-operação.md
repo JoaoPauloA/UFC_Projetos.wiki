@@ -1,5 +1,5 @@
 ## Inscrever-se em um projeto -CP01
-* Operação: RealizarInscrição(int:Matria, String nome, String semestre);
+* **Operação**: RealizarInscrição(int:Matria, String nome, String semestre);
 * Referencia: Inscrever-se em Projeto;
 * Pré-condições: período de inscrição disponível, aluno apto a realizar inscrição e quantidade de vagas suficientes.
 * Pós-condições: 
