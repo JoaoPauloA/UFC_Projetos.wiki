@@ -2,26 +2,22 @@
 
 * A falta de investimentos da IF.
 
-* O numero de bolsas disponiveis pode ser abaixo do que foi requerido.
-
-* Cancelamento/Suspensão do projeto.
+* O numero de bolsas disponíveis pode ser abaixo do que foi requerido.
 
 * Responsabilidades da equipe de projeto não delineadas.
 
-* Qualidade das bolsas não atingem expectativa dos Usuarios.
+* Qualidade das bolsas não atingem expectativa dos Usuários.
 
-* Componentes previstos podem nao estar aptos as necessidades do projeto.
+* Componentes previstos podem não estar aptos as necessidades do projeto.
 
 * Baixo engajamento por parte dos participantes do projeto.
 
-* Partes envolvidas nao cientes do desafio do projeto.
+* Partes envolvidas não cientes do desafio do projeto.
 
-* Desconhecimento de alguma diretoria/unidade acerca da abrangencia do projeto.
+* Desconhecimento de alguma diretoria/unidade acerca da abrangência do projeto.
 
-* Perda/roubo/sabotagem do codigo-fonte.
+* saída de pessoa chave do projeto.
 
-* saida de pessoa chave do projeto.
-
-* Equipe inexperiente para o nivel de complexidade do projeto.
+* Equipe inexperiente para o nível de complexidade do projeto.
 
 
