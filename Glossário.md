@@ -1,3 +1,3 @@
 ## TERMOS 
 
-** if = Instituição Financiadora 
+# if = Instituição Financiadora 
