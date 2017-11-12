@@ -6,11 +6,15 @@
 
 * O numero de bolsas disponíveis pode ser abaixo do que foi requerido.
 
+## RISCOS TÉCNICOS 
+
 * Responsabilidades da equipe de projeto não delineadas.
 
 * Qualidade das bolsas não atingem expectativa dos Usuários.
 
 * Componentes previstos podem não estar aptos as necessidades do projeto.
+
+## RISCOS DE NEGOCIO 
 
 * Baixo engajamento por parte dos participantes do projeto.
 
