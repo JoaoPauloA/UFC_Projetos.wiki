@@ -4,26 +4,23 @@
 
 * A falta de investimentos da IF.
 
-* O numero de bolsas disponíveis pode ser abaixo do que foi requerido.
+* saída de pessoa chave do projeto.
+
+* quantidade de vagas não foram preenchidas.
+
+* Equipe inexperiente para o nível de complexidade do projeto.
 
 ## RISCOS TÉCNICOS 
 
 * Responsabilidades da equipe de projeto não delineadas.
 
-* Qualidade das bolsas não atingem expectativa dos Usuários.
+* Partes envolvidas não cientes do desafio do projeto.
 
 * Componentes previstos podem não estar aptos as necessidades do projeto.
 
 ## RISCOS DE NEGOCIO 
 
-* Baixo engajamento por parte dos participantes do projeto.
-
-* Partes envolvidas não cientes do desafio do projeto.
+* o valor disponibilizado pela IF, foi a baixo do mínimo requerido.
 
 * Desconhecimento de alguma diretoria/unidade acerca da abrangência do projeto.
-
-* saída de pessoa chave do projeto.
-
-* Equipe inexperiente para o nível de complexidade do projeto.
-
 
