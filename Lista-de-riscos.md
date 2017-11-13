@@ -8,7 +8,7 @@
 
 * Responsabilidades da equipe de projeto não delineadas. 
 * Partes envolvidas não cientes do desafio do projeto.  
-* Problemas com a interface do sistema(IHC).
+* Problemas com a interface do sistema(IHC), deixando usuario com dificuldade de interagir.
 * Perda ou roubo do código-fonte.
 
 ## RISCOS DE NEGOCIO 
