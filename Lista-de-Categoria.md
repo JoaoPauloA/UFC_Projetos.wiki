@@ -1,0 +1,1 @@
+<strong>1 - TRANSAÇÃO DE NEGOCIO:<\strong> 
