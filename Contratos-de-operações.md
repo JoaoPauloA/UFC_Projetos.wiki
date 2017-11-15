@@ -22,4 +22,4 @@
 * <strong>Pos-condições</strong>:
    - criou-se uma instancia i de aluno com projeto.
    - associou-se um aluno i a  um projeto.
-   - removeu-se quantidade de projetos do aluno. 
+   - removeu-se quantidade de projetos que o aluno pode ter. 
