@@ -20,7 +20,6 @@
 
 <strong>6 – Local da transação; local do serviço:</strong> 
 * NewSigaa
-* App
 
 <strong>7 – Eventos notáveis, cuja hora e local geralmente precisam ser lembrados:</strong> 
 * Frequencia
