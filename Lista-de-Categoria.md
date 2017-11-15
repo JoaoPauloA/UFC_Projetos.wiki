@@ -42,4 +42,4 @@
 * Registro de frequencia.
 
 <strong>12 – Instrumentos financeiros:</strong> 
-* Dinheiro Real
+* Dinheiro Real (IF)
