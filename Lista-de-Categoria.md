@@ -1,6 +1,11 @@
 <strong>1 - Transacao de negocio:</strong> 
+* Solicitar Bolsa
+* Solicitar Financiamento
+* Solicitar vagas
 
 <strong>2 – Transações de linhas de item:</strong> 
+* Cadastro
+* Matricula
 
 <strong>3 – Produtos ou serviços relacionados com transação ou com linha de item de transação:</strong> 
 
