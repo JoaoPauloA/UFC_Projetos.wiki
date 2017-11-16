@@ -12,7 +12,7 @@ Visando uma melhor organização no processo de inscrição e seleção de bolsi
 
  *  Ser reconhecido no âmbito institucional e acadêmico como um  sistema que satisfaz as necessidades de seus usuários.
 
- *  Ser global e referencia no ramo educacional e academico.
+ *  Ser global e referencia no ramo educacional e academico(<strong>Benchmark</strong>).
 
  *  Ser a primeira opção de todo aluno, quando o mesmo estiver a procura de bolsas.
   
