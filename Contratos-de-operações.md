@@ -1,5 +1,5 @@
 ## COP001 - Cadastrar Usuario
-* <strong>Operação:</strong> Cadastrar_Usuario(usuario:Usuario)
+* <b>Operação:</b> Cadastrar_Usuario(usuario:Usuario)
 * <strong>Referencias cruzadas:</strong> CDU Cadastro de usuario
 * <strong>Pre-condição</strong>: Existe um cadastro em andamento
 * <strong>Pos-condições</strong>:
