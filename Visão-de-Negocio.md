@@ -4,7 +4,7 @@ Visando uma melhor organização no processo de inscrição e seleção de bolsi
 
  *  O mesmo oferece aos usuários a comodidade da utilização online, evitando transtornos; 
 
- *  Maior controle quanto ao bolsistas pela universidade.
+ *  Maior controle quanto aos bolsistas pela universidade, visto que a mesma pode verificar quantas e quais bolsas o aluno esta matriculado.
 
  *  Expansão do sistema para outras universidades.
 
