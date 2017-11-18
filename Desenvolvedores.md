@@ -6,10 +6,16 @@
   <tr>
     <td>JOAO PAULO</td>
     <td>Analise e implementação</td>
+  </tr>
+  <tr>
     <td>MARCUS VINICIUS</td>
     <td>Analise e implementação</td>
+  </tr>
+  <tr>
     <td>MICHAEL FARIAS</td>
     <td>Design e implementação</td>
+  </tr>
+  <tr>
     <td>DIEGO SOARES</td>
     <td>Analise e design</td>  
   </tr>
