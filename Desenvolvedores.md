@@ -1,8 +1,4 @@
  <table style="width:100%">
- <tr>
-<th>EQUIPE</th>
-<th/>
-</tr>
  <tr/>
   <tr>
     <th>NOME</th>
