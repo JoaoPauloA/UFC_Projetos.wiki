@@ -1,4 +1,6 @@
  <table style="width:100%">
+ <tr>EQUIPE</tr>
+ <tr/>
   <tr>
     <th>NOME</th>
     <th>FUNCAO</th>
