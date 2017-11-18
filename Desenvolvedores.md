@@ -8,6 +8,8 @@
   <tr>
     <th>NOME</th>
     <th>FUNCAO</th>
+    <th/>
+    <th/>
   </tr>
   <tr>
     <td>JOAO PAULO</td>
