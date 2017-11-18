@@ -12,9 +12,13 @@
   <tr>
     <td>JOAO PAULO</td>
     <td>MARCUS VINICIUS</td>
+    <td>MICHAEL FARIAS</td>
+    <td>DIEGO SOARES</td>
   </tr>
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
+    <td>Analise e implementação</td>
+    <td>Analise e implementação</td>
+    <td>Design e implementação</td>
+    <td>Analise e design</td>    
   </tr>
 </table> 
