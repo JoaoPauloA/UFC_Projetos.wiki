@@ -2,4 +2,7 @@
 
 Visando agilizar o desempenho das universidades públicas, em relação ao gerenciamento de projetos estudantis, o sistema, em sua maior parte online, vem sendo desenvolvido com o intuito de facilitar a vida não somente da universidade, mas também dos estudantes, que poderão acompanhar com maior agilidade o processo de administração e gerenciamento dos projetos de sua universidade.
 
+
+![](https://github.com/JoaoPauloA/UFC_Projetos/blob/master/logos.png)
+
  
