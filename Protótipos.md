@@ -21,3 +21,8 @@ Esta é a página que o aluno visualiza após efetuar o login. Aqui o aluno pode
 ## Página de frequência de atividades 
 Nesta página, o aluno registra as atividades desempenhadas na data de realização das mesmas, para cada projeto em que o aluno é bolsista. 
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/FrequenciaAluno.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/FrequenciaAluno.jpg)</a>
+
+
+## Página de Alunos em Projetos
+Esta página é destinada aos professores cadastrados no sistema. Nela, o professor pode visualizar os alunos cadastrados em cada projeto, podendo selecionar alunos para etapas seguintes em um processo de seleção ou confirmar as atividades desempenhadas por alunos já aprovados em uma seleção.
+<a href=">https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProfessorAlunos.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProfessorAlunos.jpg)</a>
