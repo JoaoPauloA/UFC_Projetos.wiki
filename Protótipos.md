@@ -11,5 +11,5 @@ Esta página é destinada aos professores cadastrados no sistema que desejam sub
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/CadastroProjeto.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/CadastroProjeto.jpg)</a>
 
 ## Página de Cadastro de aluno em projeto
-Esta página é destinada aos alunos cadastrados no sistema que desejam participar de um projeto. Na opção de projetos apenas são listados os projetos que o aluno pode cadastrar-se.
+Esta página é destinada aos alunos cadastrados no sistema que desejam participar de um projeto. Na opção **projetos**, apenas são listados os projetos que o aluno pode cadastrar-se.
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/AlunoProjeto.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/AlunoProjeto.jpg)</a>
