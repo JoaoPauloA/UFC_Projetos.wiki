@@ -16,3 +16,4 @@ Esta página é destinada aos alunos cadastrados no sistema que desejam particip
 
 ## Página de Bolsas do Aluno 
 Esta é a página que o aluno visualiza após efetuar o login. Aqui o aluno pode acompanhar o processo de seleção dos projetos que ele se submeteu a participar. Clicando nos projetos já aprovados, o aluno é direcionado para uma página onde é possível registrar as frequências das atividades desenvolvidas.
+<a href ="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProjetosDoAluno.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProjetosDoAluno.jpg)</a>
