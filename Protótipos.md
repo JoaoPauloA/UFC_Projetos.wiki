@@ -13,3 +13,6 @@ Esta página é destinada aos professores cadastrados no sistema que desejam sub
 ## Página de Cadastro de aluno em projeto
 Esta página é destinada aos alunos cadastrados no sistema que desejam participar de um projeto. Na opção **projetos**, apenas são listados os projetos que o aluno pode cadastrar-se.
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/AlunoProjeto.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/AlunoProjeto.jpg)</a>
+
+## Página de Bolsas do Aluno 
+Esta é a página que o aluno visualiza após efetuar o login. Aqui o aluno pode acompanhar o processo de seleção dos projetos que ele se submeteu a participar. Clicando nos projetos já aprovados, o aluno é direcionado para uma página onde é possível registrar as frequências das atividades desenvolvidas.
