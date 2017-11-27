@@ -26,3 +26,8 @@ Nesta página, o aluno registra as atividades desempenhadas na data de realizaç
 ## Página de Alunos em Projetos
 Esta página é destinada aos professores cadastrados no sistema. Nela, o professor pode visualizar os alunos cadastrados em cada projeto, podendo selecionar alunos para etapas seguintes em um processo de seleção ou confirmar as atividades desempenhadas por alunos já aprovados em uma seleção.
 <a href=">https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProfessorAlunos.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProfessorAlunos.jpg)</a>
+
+
+## Página de Confirmação de atividades desempenhadas
+Esta página permite aos profesores avisualização dos registros de atividades que cada aluno desempenhou. O professor categoriza a situação de cada atividade como **deferida** ou **indeferida**.
+<a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProfessorFrequencia.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/ProfessorFrequencia.jpg)</a>
