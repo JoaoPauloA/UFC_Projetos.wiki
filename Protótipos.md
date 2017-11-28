@@ -4,11 +4,11 @@ Na **página de login** do sistema New Sigaa, o usuário que já possui cadastro
 
 ## Página de Cadastro de Usuário
 Nesta página, o usuário que ainda não possui cadastro, deve preencher os campos **Nome, CPF, Email, Curso, Perfil, Matrícula e Senha**,para efetuar o mesmo, como mostra a figura abaixo:
-<a href = "https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/CadastroDeUsuario.jpg">![Cadastro de Usuário do Sisitema](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/CadastroDeUsuario.jpg)</a>
+<a href = "https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroDeUsuario.jpg">![Cadastro de Usuário do Sisitema](https://github.com/JoaoPauloA/UFC_Projetos/blob/master/imagens/CadastroDeUsuario.jpg)</a>
 
 ## Página de Cadastro de Projetos
 Esta página é destinada aos professores cadastrados no sistema que desejam submeter um projeto no mesmo. Os campos a serem preenchidos são mostrados na figura abaixo:
-<a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/CadastroProjeto.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/CadastroProjeto.jpg)</a>
+<a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroProjeto.jpg">![](https://https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroProjeto.jpg)</a>
 
 ## Página de Cadastro de aluno em projeto
 Esta página é destinada aos alunos cadastrados no sistema que desejam participar de um projeto. Na opção **projetos**, apenas são listados os projetos que o aluno pode cadastrar-se.
