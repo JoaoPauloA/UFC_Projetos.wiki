@@ -20,7 +20,7 @@
 # Hardware e interfaces de interesse
 - Dispositivos com acesso a navegador web.
 
-# Visão
+## Visão
 
 # Introdução
 - O sistema foi projetado pensando na dificuldade de gerênciar projetos Universitário, como é voltado para o público universitário de forma geral, o sistema é de fácil compreensão e garante um bom nível de segurança de dados.
