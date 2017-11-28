@@ -20,17 +20,17 @@
 # Hardware e interfaces de interesse
 - Dispositivos com acesso a navegador web.
 
-## Visão
+# Visão
 
-# Introdução
+## Introdução
 - O sistema foi projetado pensando na dificuldade de gerênciar projetos Universitário, como é voltado para o público universitário de forma geral, o sistema é de fácil compreensão e garante um bom nível de segurança de dados.
 
-# Posicionamento
+## Posicionamento
 - O sistema fornece a possibilidade do usuário acompanhar projetos disponíveis e com vagas, projetos já preenchidos ou em fase de seleção não serão visíveis para cadastro de novos concorrentes a bolsa, mas poderão ser vistos por quem concorre. O usuário com nível de acesso de professor, pode vizualizar todos os seus projetos aceitos e rejeitados, com observações da IF, caso seja deixado.
 
 - O sistema gerencia os vinculos de projetos universitários com programas de uma IF e facilita a gerência de projetos, com sistema de cadastro, de notícias, seleção e frequência.
 
-# Objetivos do usuário
+## Objetivos do usuário
 
 <b>Intituição Financiadora:</b> Instituição que financia programas para universidades;
 
