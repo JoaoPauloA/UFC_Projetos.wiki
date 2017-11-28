@@ -8,7 +8,7 @@ Nesta página, o usuário que ainda não possui cadastro, deve preencher os camp
 
 ## Página de Cadastro de Projetos
 Esta página é destinada aos professores cadastrados no sistema que desejam submeter um projeto no mesmo. Os campos a serem preenchidos são mostrados na figura abaixo:
-<a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroProjeto.jpg">![](https://https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroProjeto.jpg)</a>
+<a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroProjeto.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/CadastroProjeto.jpg)</a>
 
 ## Página de Cadastro de aluno em projeto
 Esta página é destinada aos alunos cadastrados no sistema que desejam participar de um projeto. Na opção **projetos**, apenas são listados os projetos que o aluno pode cadastrar-se.
