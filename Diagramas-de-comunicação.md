@@ -1,4 +1,2 @@
-<a href = "https://i.imgur.com/hjFL47U.jpg">Cadastrar-se em projeto</a> - <a href = "https://i.imgur.com/kuY23n0.jpg">Registrar frequência</a>
-<a href = "https://i.imgur.com/hjFL47U.jpg">![](https://i.imgur.com/hjFL47U.jpg)</a>
-<a href = "https://i.imgur.com/hjFL47U.jpg">Cadastrar-se em projeto</a> - <a href = "https://i.imgur.com/kuY23n0.jpg">Registrar frequência</a>
-<a href = "https://i.imgur.com/kuY23n0.jpg">![](https://i.imgur.com/kuY23n0.jpg)</a>
+## Processo de seleção de alunos em um projeto
+![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Processo%20de%20seleção%20de%20alunos%20em%20projetos.jpg)
