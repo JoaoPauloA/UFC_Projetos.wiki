@@ -1,6 +1,6 @@
-# Funcionalidade
+* Funcionalidade
 
-* Fornecer o gerenciamento de projetos Universitários
+- Fornecer o gerenciamento de projetos Universitários
 
 - Gerenciar de forma online projetos Universitários, gerando vínculos com um programa de uma Instituição financeira e gerando bolsas.
 
