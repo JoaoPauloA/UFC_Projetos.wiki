@@ -3,3 +3,5 @@ Esta página contém os **diagramas de atividades** referentes aos quatro princi
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Cadastrar%20Projeto.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Cadastrar%20Projeto.jpg)</a>
 ## Disponibilizar Inscrições
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Disponibilizar%20Inscri%C3%A7%C3%B5es.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Disponibilizar%20Inscri%C3%A7%C3%B5es.jpg)</a>
+## Registrar Frequência
+<a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Registrar%20Frequ%C3%AAncias.jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Registrar%20Frequ%C3%AAncias.jpg)</a>
