@@ -1,5 +1,5 @@
 ## Cadastrar Projeto
-O diagrama mostra como funciona o processo de cadastro de um projeto no sistema.
+O diagrama mostra o funcionamento do  processo de cadastro de um projeto no sistema.
 <a href="https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Cadastrar%20projeto(CD).jpg">![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/Cadastrar%20projeto(CD).jpg)</a>
 
 
