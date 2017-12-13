@@ -4,6 +4,8 @@
 
 # Model
 
+[visualise completo](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/model_entidade.jpg)
+
 ![](https://raw.githubusercontent.com/JoaoPauloA/UFC_Projetos/master/imagens/model_struture.png)
 
 # Camada de serviço
